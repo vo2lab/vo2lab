@@ -15,7 +15,7 @@ I help companies build, rescue and scale products where hardware, software, paym
 ## Selected work
 
 - Designed the architecture and product logic behind the o:range payment ecosystem, including app payments, account credit, location logic, reporting, machine interaction and operator workflows.
-- Built and refined Raspberry Pi-based control systems, kiosk interfaces, GPIO/relay/sensor handling, BLE data transfer, QR integrations, motor control logic and remote support tooling.
+- Built and refined embedded linux control systems, kiosk interfaces, GPIO/relay/sensor handling, BLE data transfer, QR integrations, motor control logic and remote support tooling.
 - Created LAMP/PHP/MySQL/WordPress business tools for payments, reporting, customer accounts, machine logs, reconciliation, scheduled jobs and support operations.
 - Work has supported more than 90 UK systems, more than 400 million balls dispensed, more than £35 million processed for customers and more than 70,000 registered users.
 
