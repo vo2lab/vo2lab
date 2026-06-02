@@ -9,7 +9,7 @@ I help companies build, rescue and scale products where hardware, software, paym
 - Embedded Linux, Raspberry Pi builds, kiosks, QR readers, GPIO, relays, sensors and motor control
 - Stripe Connect, Payment Intents, app payments, connected accounts, commission logic and reconciliation
 - SaaS dashboards, customer accounts, reporting, admin workflows and field support tools
-- Python, PHP, LAMP, WordPress plugins, MySQL, SQLite, REST APIs and data pipelines
+- Python, PHP, LAMP, MySQL, SQLite, AWS, Google Cloud, REST APIs and data pipelines
 - BLE, iOS and Android app workflows, diagnostics, deployment and operational monitoring
 
 ## Selected work
